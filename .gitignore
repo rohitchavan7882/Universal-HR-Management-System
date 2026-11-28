@@ -1,0 +1,14 @@
+﻿_pycache_/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.streamlit/secrets.toml
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.DS_Store
+Thumbs.db
